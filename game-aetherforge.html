@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AetherForge Online: calificación, descripción, tráiler y galería de imágenes. Un vasto universo voxel de fantasía steampunk donde la minería de recursos raros y la forja de naves voladoras dicta el poder geopolítico mundial.">
+    <title>AetherForge Online | JuraRain Studios</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body data-page="game">
+    <a class="skip-link" href="#game">Saltar al contenido</a>
+
+    <header class="site-header">
+        <div class="site-header__inner container">
+            <a class="brand" href="index.html" aria-label="JuraRain Studios, ir al inicio">
+                <span class="brand__mark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 11h4M8 9v4"/>
+                        <path d="M15 12h.01M18 10h.01"/>
+                        <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258A4 4 0 0 0 17.32 5z"/>
+                    </svg>
+                </span>
+                <span class="brand__text">
+                    <span class="brand__name">JURARAIN</span>
+                    <span class="brand__sub">STUDIOS</span>
+                </span>
+            </a>
+
+            <nav class="site-nav" aria-label="Navegación principal">
+                <ul class="site-nav__list">
+                    <li><a class="site-nav__link" href="index.html">Inicio</a></li>
+                    <li><a class="site-nav__link" href="about.html">Sobre Nosotros</a></li>
+                    <li><a class="site-nav__link is-active" href="projects.html" aria-current="true">Proyectos</a></li>
+                    <li><a class="site-nav__link" href="technologies.html">Tecnologías</a></li>
+                    <li><a class="site-nav__link" href="contact.html">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <a class="btn btn--outline btn--sm site-header__login" href="login.html">Inicio de Sesión</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="game" class="game" aria-labelledby="game-title">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Ruta de navegación">
+                    <ol class="breadcrumb__list">
+                        <li><a href="projects.html">Proyectos</a></li>
+                        <li><span aria-current="page">AetherForge Online</span></li>
+                    </ol>
+                </nav>
+
+                <div class="game__head">
+                    <p class="eyebrow">MMORPG · 2025</p>
+                    <h1 id="game-title" class="page-title">AetherForge Online</h1>
+                    <p class="section-lead">Un vasto universo voxel de fantasía steampunk donde la minería de recursos raros y la forja de naves voladoras dicta el poder geopolítico mundial.</p>
+                </div>
+
+                <div class="game__layout">
+                    <div class="game__media">
+                        <div class="player">
+                            <video class="player__video" controls preload="metadata" poster="image/game-aetherforge.jpg" aria-label="Tráiler de AetherForge Online">
+                                <source src="video/aetherforge-trailer.mp4" type="video/mp4">
+                                Tu navegador no admite video HTML5.
+                            </video>
+                        </div>
+                        <p class="player__note">Tráiler de muestra con el arte del juego; se reemplazará por el tráiler oficial.</p>
+
+                        <div class="gallery" role="region" aria-roledescription="carrusel" aria-label="Galería de imágenes de AetherForge Online">
+                            <div class="gallery__stage">
+                                <div class="gallery__viewport" tabindex="0" aria-label="Imágenes del juego; usa las flechas del teclado para avanzar">
+                                    <ul class="gallery__track">
+                                    <li class="gallery__slide" id="aetherforge-slide-1" role="group" aria-roledescription="diapositiva" aria-label="1 de 4">
+                                        <figure class="gallery__figure">
+                                            <img src="image/aetherforge-1.jpg" width="1280" height="720" alt="Ilustración de AetherForge Online: islas flotantes de cubos y dirigibles steampunk al atardecer">
+                                            <figcaption class="gallery__caption">Islas voxel y dirigibles al atardecer</figcaption>
+                                        </figure>
+                                    </li>
+                                    <li class="gallery__slide" id="aetherforge-slide-2" role="group" aria-roledescription="diapositiva" aria-label="2 de 4">
+                                        <figure class="gallery__figure">
+                                            <img src="image/aetherforge-2.jpg" width="1280" height="720" alt="Ilustración de AetherForge Online: flota de dirigibles sobre un mar de nubes" loading="lazy">
+                                            <figcaption class="gallery__caption">Flota de naves sobre el mar de nubes</figcaption>
+                                        </figure>
+                                    </li>
+                                    <li class="gallery__slide" id="aetherforge-slide-3" role="group" aria-roledescription="diapositiva" aria-label="3 de 4">
+                                        <figure class="gallery__figure">
+                                            <img src="image/aetherforge-3.jpg" width="1280" height="720" alt="Ilustración de AetherForge Online: plataformas voxel suspendidas con engranajes al fondo" loading="lazy">
+                                            <figcaption class="gallery__caption">Plataformas de forja suspendidas en el aire</figcaption>
+                                        </figure>
+                                    </li>
+                                    <li class="gallery__slide" id="aetherforge-slide-4" role="group" aria-roledescription="diapositiva" aria-label="4 de 4">
+                                        <figure class="gallery__figure">
+                                            <img src="image/aetherforge-4.jpg" width="1280" height="720" alt="Ilustración de AetherForge Online: dirigibles y engranajes en un cielo dorado" loading="lazy">
+                                            <figcaption class="gallery__caption">Engranajes del cielo y rutas de comercio</figcaption>
+                                        </figure>
+                                    </li>
+                                    </ul>
+                                </div>
+                                <button class="gallery__nav gallery__nav--prev" type="button" aria-label="Imagen anterior">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                                </button>
+                                <button class="gallery__nav gallery__nav--next" type="button" aria-label="Imagen siguiente">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                                </button>
+                                <p class="gallery__counter" aria-hidden="true"><span class="gallery__current">1</span> / 4</p>
+                            </div>
+                            <p class="visually-hidden gallery__status" role="status" aria-live="polite">Imagen 1 de 4.</p>
+                            <ul class="gallery__thumbs" aria-label="Miniaturas de la galería">
+                                <li><button class="gallery__thumb is-active" type="button" data-slide="0" aria-label="Ver imagen 1: Islas voxel y dirigibles al atardecer" aria-current="true"><img src="image/aetherforge-1.jpg" width="160" height="90" alt="" loading="lazy"></button></li>
+                                <li><button class="gallery__thumb" type="button" data-slide="1" aria-label="Ver imagen 2: Flota de naves sobre el mar de nubes" aria-current="false"><img src="image/aetherforge-2.jpg" width="160" height="90" alt="" loading="lazy"></button></li>
+                                <li><button class="gallery__thumb" type="button" data-slide="2" aria-label="Ver imagen 3: Plataformas de forja suspendidas en el aire" aria-current="false"><img src="image/aetherforge-3.jpg" width="160" height="90" alt="" loading="lazy"></button></li>
+                                <li><button class="gallery__thumb" type="button" data-slide="3" aria-label="Ver imagen 4: Engranajes del cielo y rutas de comercio" aria-current="false"><img src="image/aetherforge-4.jpg" width="160" height="90" alt="" loading="lazy"></button></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <aside class="game__info" aria-label="Información del juego">
+                        <div class="rating" role="group" aria-label="Calificación: 4.8 de 5">
+                            <p class="rating__score">4.8<span class="rating__max"> / 5</span></p>
+                            <div class="rating__body">
+                                <div class="rating__stars" aria-hidden="true">
+                                    <svg class="rating__stars-base" viewBox="0 0 120 24" fill="currentColor" stroke="none" aria-hidden="true"><g transform="translate(0 0)"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></g><g transform="translate(24 0)"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></g><g transform="translate(48 0)"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></g><g transform="translate(72 0)"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></g><g transform="translate(96 0)"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></g></svg>
+                                    <div class="rating__stars-fill" style="width: 96.0%"><svg class="rating__stars-top" viewBox="0 0 120 24" fill="currentColor" stroke="none" aria-hidden="true"><g transform="translate(0 0)"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></g><g transform="translate(24 0)"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></g><g transform="translate(48 0)"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></g><g transform="translate(72 0)"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></g><g transform="translate(96 0)"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></g></svg></div>
+                                </div>
+                                <p class="rating__label">CALIFICACIÓN</p>
+                            </div>
+                        </div>
+
+                        <div class="game__about">
+                            <h2 class="game__subtitle">Descripción</h2>
+                            <p>En un mundo de islas flotantes hechas de cubos, el poder depende de dos cosas: los recursos raros que se extraen del suelo y las naves voladoras que los transportan. Quien forja mejores naves y mejores alianzas dicta el rumbo del universo.</p>
+                            <p>AetherForge Online es un MMORPG persistente con economía impulsada por los jugadores y temporadas que renuevan el mapa. Hoy se encuentra en su Temporada 4.</p>
+                            <ul class="check-list">
+                                <li>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                                    Minería de recursos raros y forja de naves voladoras
+                                </li>
+                                <li>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                                    Mundo persistente que evoluciona con cada temporada
+                                </li>
+                                <li>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                                    Alianzas y economía de jugadores que definen el poder geopolítico
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="game__spec">
+                            <h2 class="game__subtitle">Ficha del juego</h2>
+                            <dl class="spec">
+                                <div><dt>Género</dt><dd>MMORPG</dd></div>
+                                <div><dt>Año</dt><dd>2025</dd></div>
+                                <div><dt>Estado</dt><dd>Temporada 4</dd></div>
+                            </dl>
+                        </div>
+
+                        <div class="game__actions">
+                            <a class="btn btn--primary" href="contact.html">Escribir al estudio</a>
+                            <a class="btn btn--secondary" href="projects.html#titulos">Volver al catálogo</a>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--band game-related" aria-labelledby="related-title">
+            <div class="container">
+                <div class="section-heading">
+                    <div class="section-heading__text">
+                        <p class="eyebrow">SIGUE EXPLORANDO</p>
+                        <h2 id="related-title" class="section__title">Más mundos de JuraRain</h2>
+                    </div>
+                    <a class="btn btn--secondary btn--sm section-heading__action" href="projects.html">Ver Todos los Juegos</a>
+                </div>
+                <div class="game-grid game-grid--pair">
+                        <article class="game-card">
+                            <div class="game-card__media game-card__media--chrono" role="img" aria-label="Arte de Chrono-Shade: Cybernetic Outlaw"></div>
+                            <div class="game-card__body">
+                                <p class="game-card__meta">
+                                    <span class="game-card__genre">RPG DE ACCIÓN</span>
+                                    <span class="game-card__status">DISPONIBLE</span>
+                                    <span class="game-card__rating">
+                                        <svg viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                        4.9
+                                    </span>
+                                </p>
+                                <h3 class="game-card__title">Chrono-Shade: Cybernetic Outlaw</h3>
+                                <a class="game-card__link" href="game-chrono-shade.html">
+                                    VER DETALLES
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" x2="19" y1="12" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                                </a>
+                            </div>
+                        </article>
+                        <article class="game-card">
+                            <div class="game-card__media game-card__media--void" role="img" aria-label="Arte de Void Drifter: Gravity Shift"></div>
+                            <div class="game-card__body">
+                                <p class="game-card__meta">
+                                    <span class="game-card__genre">SPACE RACER</span>
+                                    <span class="game-card__status">EN DESARROLLO</span>
+                                    <span class="game-card__rating">
+                                        <svg viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                        4.7
+                                    </span>
+                                </p>
+                                <h3 class="game-card__title">Void Drifter: Gravity Shift</h3>
+                                <a class="game-card__link" href="game-void-drifter.html">
+                                    VER DETALLES
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" x2="19" y1="12" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                                </a>
+                            </div>
+                        </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="site-footer__grid">
+                <div class="site-footer__brand">
+                    <a class="brand" href="index.html" aria-label="JuraRain Studios, ir al inicio">
+                        <span class="brand__mark" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 11h4M8 9v4"/>
+                                <path d="M15 12h.01M18 10h.01"/>
+                                <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258A4 4 0 0 0 17.32 5z"/>
+                            </svg>
+                        </span>
+                        <span class="brand__text">
+                            <span class="brand__name">JURARAIN</span>
+                            <span class="brand__sub">STUDIOS</span>
+                        </span>
+                    </a>
+                    <p>Creando experiencias de juego inmersivas que marcan época. La próxima generación de mecánicas y arte digital está aquí.</p>
+                </div>
+
+                <div>
+                    <h2 class="site-footer__heading">NAVEGACIÓN</h2>
+                    <ul class="site-footer__links">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="about.html">Sobre Nosotros</a></li>
+                        <li><a href="projects.html">Proyectos</a></li>
+                        <li><a href="technologies.html">Tecnologías</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h2 class="site-footer__heading">SOPORTE</h2>
+                    <ul class="site-footer__links">
+                        <li><a href="#">Base de Conocimientos</a></li>
+                        <li><a href="#">Reportar Error</a></li>
+                        <li><a href="#">Foros Públicos</a></li>
+                        <li><a href="#">Preguntas Frecuentes</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h2 class="site-footer__heading">LEGAL</h2>
+                    <ul class="site-footer__links">
+                        <li><a href="#">Términos de Servicio</a></li>
+                        <li><a href="#">Política de Privacidad</a></li>
+                        <li><a href="#">EULA de Juegos</a></li>
+                        <li><a href="#">Código de Conducta</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="site-footer__bottom">
+                <p class="site-footer__copy">&copy; 2026 JuraRain Studios. Todos los derechos reservados. Diseñado para el multiverso.</p>
+                <ul class="site-footer__social" aria-label="Redes sociales">
+                    <li>
+                        <a href="#" aria-label="X (Twitter)">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M4 4l16 16"/>
+                                <path d="M20 4L4 20"/>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" aria-label="Discord">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"/>
+                                <circle cx="9" cy="12" r=".5" fill="currentColor"/>
+                                <circle cx="15" cy="12" r=".5" fill="currentColor"/>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" aria-label="YouTube">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect width="20" height="14" x="2" y="5" rx="4"/>
+                                <path d="m10 9 5 3-5 3Z"/>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect width="18" height="18" x="3" y="3" rx="5"/>
+                                <circle cx="12" cy="12" r="4"/>
+                                <circle cx="17.5" cy="6.5" r=".5" fill="currentColor"/>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="javascripy.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
